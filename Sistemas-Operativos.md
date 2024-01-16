@@ -7,5 +7,7 @@
 # Versiones Móviles
 ## Versiones de la distribución de Android
 ![ANDROID](https://github.com/FundComputacionles-P-Oct23-Feb24/trabajoclases-06-2bim-CisneParra/assets/147663582/fa8a6710-ae3f-46ce-a3d2-2a9684b49a7e)
-
 ## Versiones de la distribución de iOS
+# Bibliografía
+### https://www.xatakandroid.com/sistema-operativo/todas-versiones-android-historia
+### https://edu.gcfglobal.org/es
